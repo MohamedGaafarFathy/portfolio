@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Gaafar Fathy — Java Backend Developer</title>
+<meta name="description" content="Java and Spring Boot developer in Cairo. Computer Science graduate, Route Academy backend diploma, projects in Java and React.">
+<meta property="og:title" content="Mohamed Gaafar Fathy — Java Backend Developer">
+<meta property="og:description" content="Java and Spring Boot developer in Cairo. Computer Science graduate, Route Academy backend diploma, projects in Java and React.">
+<meta property="og:type" content="profile">
+<style>
+  :root {
+    --ink: #251f21;
+    --ink-2: #585254;
+    --hairline: #eae9ea;
+    --teal: #73a89a;
+    --page: #ffffff;
+    --sand: #f4efec;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    font-weight: 400;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+  h1, h2, h3 { font-weight: 400; letter-spacing: -0.02em; margin: 0; }
+  h1 { font-size: 34px; line-height: 1.15; }
+  h2 { font-size: 22px; margin: 0 0 16px; }
+  h3 { font-size: 17px; font-weight: 600; letter-spacing: 0; }
+  p { margin: 0 0 16px; }
+  a { color: inherit; text-decoration: underline; text-underline-offset: 2px; text-decoration-color: #c9c6c7; }
+  a:hover { text-decoration-color: var(--ink); }
+  .fact { color: var(--ink-2); margin: 10px 0 24px; }
+  .intro { font-size: 16px; max-width: 60ch; }
+  section { margin-top: 44px; }
+  section + section { border-top: 1px solid var(--hairline); padding-top: 32px; }
+  ul { margin: 0 0 16px; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  .project { margin-bottom: 32px; }
+  .project:last-child { margin-bottom: 0; }
+  .stack { color: var(--ink-2); font-size: 14px; margin: 4px 0 12px; }
+  .project p.summary { margin: 0 0 12px; }
+  .repo { font-size: 14px; }
+  .rows { list-style: none; padding: 0; margin: 0; }
+  .rows li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid var(--hairline); margin: 0; }
+  .rows li:last-child { border-bottom: 0; }
+  .rows .name { font-weight: 600; }
+  .rows .issuer { color: var(--ink-2); font-size: 14px; }
+  .rows .when { margin-left: auto; color: var(--teal); font-weight: 600; font-size: 14px; }
+  .contact p { margin: 0 0 6px; }
+  .contact .links { color: var(--ink-2); }
+  footer { margin-top: 48px; color: var(--ink-2); font-size: 13px; }
+  @media (max-width: 480px) {
+    .wrap { padding: 32px 20px 56px; }
+    h1 { font-size: 28px; }
+    .rows .when { margin-left: 0; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Mohamed Gaafar Fathy</h1>
+    <p class="fact">Java and Spring Boot · Cairo, open to any location</p>
+    <p class="intro">Computer Science graduate from Minia University. I build backend projects in Java and Spring, and I am finishing Route Academy's Java and Spring Boot diploma. I am looking for a junior Java backend or internship role.</p>
+  </header>
+
+  <section>
+    <h2>What I work with</h2>
+    <ul>
+      <li><strong>Core Java:</strong> OOP, SOLID, factory and strategy patterns, collections, streams, algorithms and data structures</li>
+      <li><strong>Spring:</strong> Spring Boot, Spring MVC, Spring Data JPA and Hibernate, REST APIs, dependency injection and validation</li>
+      <li><strong>Data and tools:</strong> SQL, MySQL, MongoDB basics, Git, GitHub, Maven, Postman, IntelliJ IDEA</li>
+      <li><strong>Frontend:</strong> JavaScript, React, Next.js, HTML, CSS, Tailwind CSS</li>
+      <li><strong>Learning now:</strong> JUnit 5, Mockito, Docker, Spring Security and JWT</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>NileMart</h3>
+      <p class="stack">Java 17, Spring 6 MVC, Thymeleaf, Maven</p>
+      <p class="summary">An e-commerce application for the Route Academy diploma, still in progress.</p>
+      <ul>
+        <li>Console and Thymeleaf web interfaces for catalog browsing, carts and checkout, built with layered controllers, services and repositories.</li>
+        <li>Stock validation, VAT and governorate-based shipping rules, with product data loaded from CSV into in-memory repositories.</li>
+        <li>Next phase: a Spring Boot REST API with Spring Data JPA and MySQL.</li>
+      </ul>
+      <p class="repo"><a href="https://github.com/FCI-MoGaafar/NileMart">Code on GitHub</a></p>
+    </div>
+
+    <div class="project">
+      <h3>Masr Delivery</h3>
+      <p class="stack">Java 21, Maven, collections and streams</p>
+      <p class="summary">A food delivery and order management system.</p>
+      <ul>
+        <li>Standard, combo and weighted menu items created through a factory, with distance-based dispatch eligibility strategies and validated order-status transitions.</li>
+        <li>Revenue, peak-ordering-hour, district order-value and rider-delivery reports built with collections and streams.</li>
+      </ul>
+      <p class="repo"><a href="https://github.com/FCI-MoGaafar/Masr_Delivery">Code on GitHub</a></p>
+    </div>
+
+    <div class="project">
+      <h3>GymGenius</h3>
+      <p class="stack">React, Next.js, JavaScript, Tailwind CSS</p>
+      <p class="summary">My graduation project, graded Excellent.</p>
+      <ul>
+        <li>Responsive dashboards for administrators, coaches and trainees, covering class scheduling, subscriptions, trainer assignment and payment workflows.</li>
+      </ul>
+      <p class="repo"><a href="https://github.com/FCI-MoGaafar/GymGenius">Code on GitHub</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Training and certificates</h2>
+    <ul class="rows">
+      <li><span class="name">Backend Java and Spring Boot diploma</span><span class="issuer">Route Academy</span><span class="when">2026 to present</span></li>
+      <li><span class="name">Web Design, 120 hours, score 96%</span><span class="issuer">NTI, Digital Egypt Youth Program</span></li>
+      <li><span class="name">Building Web Applications using PHP and MySQL</span><span class="issuer">ITI, Mahara-Tech</span></li>
+      <li><span class="name">Introduction to MongoDB</span><span class="issuer">ITI, Mahara-Tech</span></li>
+      <li><span class="name">React JS</span><span class="issuer">ITI, Mahara-Tech</span></li>
+      <li><span class="name">Create a Website Using WordPress</span><span class="issuer">Coursera Project Network</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p>Bachelor of Computers and Information, Computer Science, Minia University, 2020 to 2024. Graduation project graded Excellent.</p>
+    <p>Coursework: data structures, algorithms, OOP, databases and software engineering.</p>
+  </section>
+
+  <section>
+    <h2>Work</h2>
+    <h3>Technical Support Specialist, WE (Telecom Egypt)</h3>
+    <p class="stack">Aug 2026 to present</p>
+    <p>I carry out configurations and troubleshoot, track and resolve support tickets.</p>
+  </section>
+
+  <section>
+    <h2>Problem solving</h2>
+    <p>I have solved 200+ problems on <a href="https://codeforces.com/profile/Mogaafar22">Codeforces as Mogaafar22</a>, covering data structures, mathematics and dynamic programming.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p><a href="tel:+201020624537">+20 102 062 4537</a></p>
+    <p><a href="mailto:mohamedgaafar909@gmail.com">mohamedgaafar909@gmail.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/mohamed-gaafar-57b6953a2">LinkedIn</a> · <a href="https://github.com/FCI-MoGaafar">GitHub</a> · <a href="https://codeforces.com/profile/Mogaafar22">Codeforces</a></p>
+  </section>
+
+  <footer>Taken from Mohamed's CV of 5 Dec 2026 and his public GitHub on 7 Dec 2026.</footer>
+
+</div>
+</body>
+</html>
